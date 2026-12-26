@@ -14,6 +14,7 @@ The functions of the trial project, one line each, under the heading of their ar
 ## casing
 
 - `to_title_case(text: str) -> str`: each word of a text with its first letter upper case and the rest lower case, the spacing kept.
+- `to_snake_case(text: str) -> str`: the words of a text in lower case, joined by one underscore.
 
 
 ## rates
