@@ -11,6 +11,8 @@ The functions of the trial project, one line each, under the heading of their ar
 
 ## casing
 
+- `to_title_case(text: str) -> str`: each word of a text with its first letter upper case and the rest lower case, the spacing kept.
+
 
 ## rates
 
