@@ -21,6 +21,10 @@ The functions of the trial project, one line each, under the heading of their ar
 ## rates
 
 
+## identifiers
+
+- `to_camel_case(text: str) -> str`: the words of a text joined in camel case, the first word lower case and each next word capitalised, no separators (`src/identifiers.py`).
+
 ## numbers
 
 - `clamp(value: float, low: float, high: float) -> float`: the value kept between the two limits (a value below `low` gives `low`, one above `high` gives `high`).
@@ -30,6 +34,8 @@ The functions of the trial project, one line each, under the heading of their ar
 - `is_palindrome(text: str) -> bool`: true when the text equals its reverse (`src/palindromes.py`).
 
 ## reversal
+
+- `reverse_words(text: str) -> str`: the words of a text in the opposite order, joined by one space (`src/reversal.py`).
 
 
 ## identifiers
