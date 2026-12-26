@@ -1,4 +1,4 @@
-from casing import to_title_case
+from casing import to_snake_case, to_title_case
 
 
 def test_to_title_case_capitalises_each_word() -> None:
@@ -15,3 +15,15 @@ def test_to_title_case_keeps_the_spacing() -> None:
 
 def test_to_title_case_of_empty_text_is_empty() -> None:
     assert to_title_case("") == ""
+
+
+def test_to_snake_case_lowers_and_joins_words_with_underscores() -> None:
+    assert to_snake_case("The Quick Brown Fox") == "the_quick_brown_fox"
+
+
+def test_to_snake_case_joins_with_one_underscore_per_gap() -> None:
+    assert to_snake_case("  one \t two\n") == "one_two"
+
+
+def test_to_snake_case_of_empty_text_is_empty() -> None:
+    assert to_snake_case("") == ""
