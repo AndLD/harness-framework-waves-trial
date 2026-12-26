@@ -24,6 +24,7 @@ The functions of the trial project, one line each, under the heading of their ar
 ## identifiers
 
 - `to_camel_case(text: str) -> str`: the words of a text joined in camel case, the first word lower case and each next word capitalised, no separators (`src/identifiers.py`).
+- `to_kebab_case(text: str) -> str`: the words of a text lower case and joined with one hyphen (`src/identifiers.py`).
 
 ## numbers
 
