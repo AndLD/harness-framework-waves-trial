@@ -22,6 +22,7 @@ The functions of the trial project, one line each, under the heading of their ar
 
 ## numbers
 
+- `clamp(value: float, low: float, high: float) -> float`: the value kept between the two limits (a value below `low` gives `low`, one above `high` gives `high`).
 
 ## palindromes
 
