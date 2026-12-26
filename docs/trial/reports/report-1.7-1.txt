@@ -1,0 +1,18 @@
+Status: blocked. Task 1.7 is claimed and partly built, but its tests cannot import `clamp`, so it is not done and not merged.
+
+Merged: none. Draft PR #12 (`feature/1.7-clamp`) is open with the work pushed and auto-merge off.
+
+Decisions:
+- The file `src/numbers.py` shadows Python's standard `numbers` module, so `from numbers import clamp` fails and `tests/test_numbers.py` does not collect. Options: (a) rename the module, e.g. `src/number_limits.py`, which changes the path the plan names; (b) keep `src/numbers.py` and load it under another name in the tests, which leaves the shadowing in place. Suggested level: D2, since the owner should pick the path.
+- Reading choice, not in the plan: a `low` above `high` returns `high`. Level D0, confirm or change.
+
+Deviations:
+- Branch and claim are in place. The task is 🟡 in its file and in the phase table, not ✅, because the tests fail.
+- Written: `clamp` in `src/numbers.py`, four tests, one line in `docs/CATALOGUE.md`, `changelog.d/1.7-clamp.md`. Lint and mypy pass; pytest fails at collection.
+- Log: `docs/development-plan/phases/phase-1-strict-two-workers/1.7.log.md`.
+- 1.6 and 1.8 were not touched, as scoped.
+
+Next step: once the owner picks the option, fix the import, run the checks, mark ✅, and enable auto-merge on #12.
+
+Recommendations:
+- Avoid module names that clash with the standard library, such as `numbers`, `types` or `random`, when the plan names them. Rename at plan-writing time rather than in the task. Why: this one only surfaced when the test imported the module.

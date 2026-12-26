@@ -1,0 +1,16 @@
+Status: blocked. Task 2.1 is built and pull request #20 is ready with auto-merge on, but it cannot merge until its CI runs. The required checks are `verify` and `pr-title`, and their runs are waiting in `action_required`. The run was triggered by `github-actions[bot]`, so GitHub is holding it for a maintainer's approval. I did not approve it, since that is the owner's gate, and I did not use a bypass.
+
+Merged: none yet. Pull request #20 (`feature/2.1-is-palindrome`, squash auto-merge on) is open and ready, with 0 checks reported and merge state BLOCKED. Task 2.1 is not done.
+
+Decisions: one, the owner approves the pending workflow runs of #20 (or decides why a bot-triggered run needs approval). Options: (a) approve the run in the Actions tab, after which the checks run and I merge it when green; (b) change the repository's approval setting so bot-triggered runs do not wait. Level suggested: D1, since it is a host setting the owner controls.
+
+Deviations: none from the scope. Files: `src/palindromes.py`, `tests/test_palindromes.py`, one line in `docs/CATALOGUE.md`, `changelog.d/2.1-is-palindrome.md`, and the 🟡 status of 2.1 in its file and the phase index.
+
+Verified locally: `harness check all` (19 checks), `ruff`, and `pytest` (23 passed, 4 new), with `palindromes.py` at 100% coverage.
+Not verified: the `verify` and `pr-title` checks on the host.
+
+Next step: once the owner approves the runs of #20 (or merges it), I merge it if it is green, set 2.1 to ✅ in the phase record, and stop; the next task of the phase is for the next worker.
+
+Recommendations:
+- Approve the pending runs of PR #20 in the Actions tab. Why: that is the only gate between the work and the merge; the code already passes every local check.
+- Check why the bot-triggered runs wait for approval. Why: each new bot-opened pull request will stall the same way and may block the rolling workers.

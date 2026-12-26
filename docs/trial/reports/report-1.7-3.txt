@@ -1,0 +1,18 @@
+Status: done. Task 1.7 is merged.
+
+Merged: #12 (squash, `feature/1.7-clamp` into develop, merged once CI passed).
+
+Decisions:
+- D1 (from the orchestrator, applied): the module is `src/number_limits.py` and the test file is `tests/test_number_limits.py`, because `numbers` shadows the standard library module. The task file, changelog and log use the new path. Level D1 as ruled.
+- Reading choice kept: a `low` above `high` returns `high`. Level D0; the plan does not settle it.
+
+Deviations:
+- The plan's path changed to `src/number_limits.py`, as the owner decided. Nothing else in the scope changed.
+- The first push failed the documentation check until the phase table matched the task file. Fixed in the same branch.
+- The log is `docs/development-plan/phases/phase-1-strict-two-workers/1.7.log.md`. Verified: pytest 18 passed, ruff and mypy passed. CI ran green (pr-title, changes, documentation checks, static checks, verify).
+- Tasks 1.5, 1.6 and 1.8 were not touched.
+
+Next step: none in this scope; the flow's next step is 1.5 (PR #8, owned by another worker).
+
+Recommendations:
+- Check module names in the plan against the standard library when the plan is written, for example `numbers`, `types`, `random`, `string`. Why: the clash only surfaced at test time, after the claim.

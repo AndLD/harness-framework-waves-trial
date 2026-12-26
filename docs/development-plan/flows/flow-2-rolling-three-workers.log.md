@@ -11,15 +11,15 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Usage:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:15 — step 1 started
-- **Unit:** 2.1 · **Executor:** cli · **Worker:** 1211e55b-a314-4973-a9cd-72a8d3e9ebb8 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.1 · **Executor:** cli · **Worker:** 1211e55b-a314-4973-a9cd-72a8d3e9ebb8 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:15 — step 1 started
-- **Unit:** 2.2 · **Executor:** cli · **Worker:** 724542b1-5fb6-4872-ba1e-7dafff5de639 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.2 · **Executor:** cli · **Worker:** 724542b1-5fb6-4872-ba1e-7dafff5de639 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:15 — step 2 started
-- **Unit:** 2.3 · **Executor:** cli · **Worker:** 67c19524-f56c-4ef5-a20e-b7e43ed7e730 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.3 · **Executor:** cli · **Worker:** 67c19524-f56c-4ef5-a20e-b7e43ed7e730 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:21 — step 1 ended: partial
@@ -38,7 +38,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** Status: done. Task 2.3 is built, merged, and recorded as ✅ on develop. |  | Merged: #19 (feature, squash, 'bb9bb14', which is the claim PR retitled), #21 (record of the merge, 'docs(plan): record the merge of task 2.3'). Done ids: 2.3. | 
 
 ### 2026-12-26 13:22 — step 2 started
-- **Unit:** 2.4 · **Executor:** cli · **Worker:** a66bc8a4-1e70-45c6-bfb8-3a525b168e36 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.4 · **Executor:** cli · **Worker:** a66bc8a4-1e70-45c6-bfb8-3a525b168e36 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:22 — running
@@ -72,7 +72,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Usage:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:27 — step 1 started
-- **Executor:** cli · **Worker:** 0fc324d5-6af9-4b8e-9aa3-92f9c1095fb3 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Executor:** cli · **Worker:** 0fc324d5-6af9-4b8e-9aa3-92f9c1095fb3 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:28 — step 1 ended: blocked
@@ -94,7 +94,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Usage:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:31 — step 3 started
-- **Unit:** 2.7 · **Executor:** cli · **Worker:** 1dc66c22-a251-4f9f-9dd0-c37fe03b0be8 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.7 · **Executor:** cli · **Worker:** 1dc66c22-a251-4f9f-9dd0-c37fe03b0be8 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:31 — step 1 ended: partial
@@ -112,7 +112,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Unit:** 2.7 · **Executor:** cli, the same worker continued after the decision: the pull request of 2.7 merged but the task is not marked done · **Worker:** 1dc66c22-a251-4f9f-9dd0-c37fe03b0be8 · **Model:** Haiku 5.5 at low effort
 
 ### 2026-12-26 13:46 — step 3 started
-- **Unit:** 2.6 · **Executor:** cli · **Worker:** 63a8bd27-be6d-4066-b2d3-6cee0760172f · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.6 · **Executor:** cli · **Worker:** 63a8bd27-be6d-4066-b2d3-6cee0760172f · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 53% (resets 2026-12-26T15:30:00Z) · weekly 55% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:46 — step 1 ended: done
@@ -124,7 +124,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** Status: done. Task 2.7's merge record is on develop; the plan now counts 2.7 as done. |  | Merged: #25 (the task, squash 'f9c98f0'); #28 (the merge record, squash '16d5732', auto-merge enabled and merged when green). Task ids done: 2.7. | 
 
 ### 2026-12-26 13:56 — step 4 started
-- **Unit:** 2.5 · **Executor:** cli · **Worker:** 3ab11dd7-a542-409e-a24b-97f9b8d3b6cc · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 2.5 · **Executor:** cli · **Worker:** 3ab11dd7-a542-409e-a24b-97f9b8d3b6cc · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 59% (resets 2026-12-26T15:30:00Z) · weekly 56% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:56 — step 3 ended: done

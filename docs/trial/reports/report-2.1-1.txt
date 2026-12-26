@@ -1,0 +1,16 @@
+Status: partial. Task 2.1 is built and its pull request is open, ready, and set to auto-merge, but it has not merged. The host reports the pull request as BLOCKED with no checks and no review decision, so I could not merge it myself, and I did not use the bypass.
+
+Merged: none yet. Pull request #20 (`feature/2.1-is-palindrome`, squash auto-merge on) is open and ready for review. Task 2.1 is ids pending.
+
+Decisions: the pull request is blocked with zero checks and no review, which may be a required review or a required check that never started. Options: (a) the owner reviews or approves #20, or (b) someone checks why no workflow run was triggered. Level suggested: D1, since this is a host-settings question for the owner.
+
+Deviations: none from the scope. Files touched: `src/palindromes.py`, `tests/test_palindromes.py`, `docs/CATALOGUE.md` (one line), `changelog.d/2.1-is-palindrome.md`, and the task's status lines (2.1.md and the phase index, set to 🟡). Nothing of 2.2 or later was touched.
+
+Verified locally: `harness check all` (19 checks), `ruff`, and `pytest` (23 passed, including 4 new). `palindromes.py` has 100% coverage.
+Not verified: CI on the host, since no checks reported.
+
+Next step: once #20 merges, retarget nothing (it targets develop), set 2.1 to ✅ in the plan record, and then the next task of the phase (2.2) is the next worker's unit.
+
+Recommendations:
+- Look at the branch-protection rule for `develop` first: a zero-check BLOCKED state usually means a required review or a required check that is not wired to this branch. Why: it is the only thing stopping the merge.
+- Check `.github/workflows/ci.yml` trigger branches include `feature/*` pushes. Why: no checks were reported at all, which suggests the workflow did not run.

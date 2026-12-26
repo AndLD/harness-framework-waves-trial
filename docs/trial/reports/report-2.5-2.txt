@@ -1,0 +1,13 @@
+Status: blocked. `docs/taxes.md`, the table of tax rates the task reads, still does not exist on `origin/develop` (0f56d44) or in any branch's history, so I could not build `tax_for`. I invented no rate and wrote no code.
+
+Merged: none.
+
+Decisions: none. The table is the owner's data, so the owner has to add it; I made no choice of my own.
+
+Deviations: none from scope. The claim stays open as draft PR #31 (`feature/2.5-tax-for`, no auto-merge, since the definition of done does not hold). Task 2.5 is 🟡 in its file and in the phase index, with the blocker in `docs/development-plan/phases/phase-2-rolling-three-workers/2.5.log.md`. The docs pre-push check passed on the last push.
+
+Next step: the owner adds `docs/taxes.md` to develop, then a worker resumes 2.5 on `feature/2.5-tax-for`.
+
+Recommendations:
+- Task 2.8 (`add_tax`) probably depends on 2.5 and will also be blocked until the table exists; check its dependency before starting it.
+- The plan has no blocked status, so 2.5 shows 🟡 with the reason in its log; a `blocked` state in the plan would make this visible in the index.

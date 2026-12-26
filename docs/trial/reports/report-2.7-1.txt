@@ -1,0 +1,21 @@
+Status: done. Task 2.7 (`mean`) is built, merged and verified. The record of its merge in the plan (2.7 to ✅) is not written yet.
+
+Merged: #25 (squash, `f9c98f0` on develop), task 2.7.
+
+Decisions: none.
+
+Deviations:
+- The session-start hook named 1.5 as the next task. I followed your scope (2.7) instead and did not touch flow 1.
+- I did one claim PR for the whole task (#25), not a separate claim and work PR, so the title went from the claim title to `feat(statistics): …` when the work landed.
+- The branch was `feature/2.7-mean`. Its first push failed on the pre-push gate, because the plan table still said ⬜. I ran `harness plan summary` and amended my own unpushed commit to drop a "(#25)" I had written in its subject. I did not force-push.
+- `gh pr merge --squash` was refused because the branch was behind develop. I used `gh pr update-branch` (a normal merge from develop, no force) and auto-merge then merged it.
+- Verified: `harness check all` 19/19, `pytest` 30 passed, ruff and mypy clean, and the PR's five checks (verify, static checks, documentation checks, pr-title, changes) all passed.
+- Not verified: CI on the post-merge develop beyond the PR's checks.
+
+Files: `src/statistics_helpers.py`, `tests/test_statistics_helpers.py`, one line under a new `## statistics` heading in `docs/CATALOGUE.md`, and 2.7's task file set to 🟡 (later synced to the phase table by `plan summary`).
+
+Next step: write the merge record for 2.7 (status ✅, the summary of the phase table), in a separate docs PR, as the phase's other merges were recorded (for example `b3d1856`). I did not do this because it touches the plan, which I was not asked to change beyond my own task.
+
+Recommendations:
+- Record the 2.7 merge (2.7.md to ✅ and the phase table) on develop, so 2.7 does not read as in progress. Why: the plan still shows 🟡 for a merged task.
+- Have the orchestrator, not each worker, make the merge-record PR for each task. Why: it avoids two workers editing the same plan files and the pre-push gate failing on table drift.

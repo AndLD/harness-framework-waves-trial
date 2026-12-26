@@ -1,0 +1,21 @@
+Status: done. Task 2.2 is built, merged, and its branch is up to date with develop.
+
+Merged: #18 (squash, into develop). Ids done: 2.2.
+
+Decisions: none.
+
+Deviations:
+- The claim commit and PR title were written with the claim wording, then the PR was retitled to `feat(reversal): reverse_words reverses the order of the words`.
+- The phase index and task file were set to 🟡 on the branch. I did not set them to ✅; the merge record is a separate develop commit (as with 2.3, #21), which I did not write. Log: none needed.
+- Merging develop into the branch twice was needed, because the phase index conflicted with other workers' status rows. Resolved by taking develop's index and setting only the 2.2 row to 🟡. Nothing else of other workers' was touched.
+- `harness` is not on PATH here; `node harness/tools/harness.mjs branch update` ran instead.
+
+Verification: pytest 27 passed (23 before the merge of develop), ruff and mypy clean; CI `verify`, `static checks`, `pr-title`, `documentation checks` all passed on the final head 16b931b.
+
+Files: `src/reversal.py`, `tests/test_reversal.py`, `docs/CATALOGUE.md` (one line), `changelog.d/2.2-reverse-words.md`.
+
+Next step: the orchestrator's merge record for 2.2 (set the 2.2 row and task file to ✅ on develop).
+
+Recommendations:
+- Give each worker its own index row commit or a status-free index, since every worker edits the same rows and the phase README conflicts on each merge of develop. Why: this cost two extra merges.
+- Add `harness` to PATH in this worktree environment, or note the `node harness/tools/harness.mjs` form in the procedure. Why: `harness branch update` failed as typed.

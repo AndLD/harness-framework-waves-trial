@@ -1,0 +1,17 @@
+Status: done. 1.6 is built, merged as PR #13 (squash, auto-merge) and its CI checks passed.
+
+Merged: #13 (task 1.6)
+
+Decisions: none
+
+Deviations: none. The session-start hook named 1.5 as the next task, but 1.6 needs only 1.1, which is done. 1.5 has an open claim (PR #8) that belongs to another worker, so I did not touch it. Its `rate_for` file and the `docs/rates.md` table are not in my scope.
+
+Reports filed: the task log `docs/development-plan/phases/phase-1-strict-two-workers/1.6.log.md`.
+
+Verification: `.venv/bin/python -m pytest -q tests/test_slugs.py` (4 passed), ruff and mypy passed, and the pre-push checks passed. The CI checks on PR #13 were all green before the merge.
+
+Next step: none in my scope. Step 4 covers 1.6 and 1.7, and 1.7 was already done before this session.
+
+Recommendations:
+- The `harness plan summary` check failed on my first push because I had set the task file to ✅ while the index still said 🟡. Edit both together in one commit next time.
+- My first `sed` edits to the plan files did not apply. Use the Edit tool for status changes.
