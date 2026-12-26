@@ -48,3 +48,7 @@ The functions of the trial project, one line each, under the heading of their ar
 ## statistics
 
 
+
+## statistics
+
+- `mean(values: list[float]) -> float`: the average of a list of numbers; an empty list raises `ValueError` (`src/statistics_helpers.py`).
