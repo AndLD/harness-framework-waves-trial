@@ -114,3 +114,53 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 ### 2026-12-26 12:49 — step 3 ended: blocked
 - **Usage after:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z) · **Measured:** 8s of wall time, 318909 tokens, $0.009 (run 2) · **Pull requests merged:** none · **Ids done:** —
 - **Report:** Status: blocked. Task 1.5 cannot be finished yet, because the table of rates is still missing. |  | Merged: none. Pull request #8 (feature/1.5-rate-for, draft, open) is still the claim of an earlier session and has not been merged. | 
+
+### 2026-12-26 12:57 — running
+- **Orchestrator:** the same, switched back from steps to waves (step 2 ended and step 3 holds task 1.5, which waits for the owner, so by steps nothing can go on), and the limit is back at 2 · **Mode:** brainstorm · **Steps:** 1 to 5 · **Run:** by waves, strict · **Workers:** 2
+- **Usage:** 5-hour 19% · weekly 51% (read before the run)
+
+### 2026-12-26 12:57 — step 4 started
+- **Unit:** 1.7 · **Executor:** cli · **Worker:** 2ccb2a15-7a42-4f7a-b5f7-e14b2cefc0db · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
+
+### 2026-12-26 12:59 — step 4 ended: blocked
+- **Unit:** 1.7 · **Usage after:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z) · **Measured:** 80s of wall time, 786826 tokens, $0.018 (run 1) · **Pull requests merged:** #12, auto-merge on, not merged yet · **Ids done:** —
+- **Report:** Status: blocked. Task 1.7 is claimed and partly built, but its tests cannot import 'clamp', so it is not done and not merged. |  | Merged: none. Draft PR #12 ('feature/1.7-clamp') is open with the work pushed and auto-merge off. | 
+
+### 2026-12-26 12:59 — step 4 started
+- **Unit:** 1.7 · **Executor:** cli, the same worker continued once (the first report was blocked) · **Worker:** 2ccb2a15-7a42-4f7a-b5f7-e14b2cefc0db · **Model:** Haiku 5.5 at low effort
+
+### 2026-12-26 12:59 — step 4 ended: blocked
+- **Unit:** 1.7 · **Usage after:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z) · **Measured:** 10s of wall time, 904761 tokens, $0.021 (run 2) · **Pull requests merged:** #12, auto-merge on, not merged yet · **Ids done:** —
+- **Report:** Status: blocked. Task 1.7 is claimed and partly built. Its tests fail at collection, so it is not done. The blocker is a naming decision the owner has to make; I did not guess. |  | Merged: none. Draft PR #12 ('feature/1.7-clamp') is open, the branch matches the remote at 'eff8a36', and auto-merge is off, as it should be while the task is not done. | 
+
+### 2026-12-26 13:00 — step 4 started
+- **Unit:** 1.7 · **Executor:** cli, the same worker continued after the decision: 1.7 is decided D1 (rename the module) · **Worker:** 2ccb2a15-7a42-4f7a-b5f7-e14b2cefc0db · **Model:** Haiku 5.5 at low effort
+
+### 2026-12-26 13:00 — decision D1: task 1.7 names src/numbers.py, which shadows the standard module numbers
+- **Options:** rename the module to src/number_limits.py (and its test file); keep the name and load it under another name in the tests; ask the owner
+- **Own analysis** (written before the worker's recommendation was read): a plan path that breaks the import of the standard library is a slip of the plan, not a product choice, so renaming is the smallest change and is below askAt (D1: it changes no behaviour and no other task, 1.7 is the only unit in the area numbers); the clamp rule for low above high is D0: keep what the worker did (it returns high) and say so in the task.
+- **Worker's recommendation:** rename (option a) and ask at D2 because the plan fixes the path.
+- **Unit:** 1.7 · **Choice:** rename to src/number_limits.py, keep low above high returning high · **Decided by:** orchestrator; the worker suggested D2, which does not hold: the path is the plan's own slip and no other task uses it
+
+### 2026-12-26 13:02 — step 4 ended: done
+- **Unit:** 1.7 · **Usage after:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z) · **Measured:** 112s of wall time, 1486229 tokens, $0.030 (run 3) · **Pull requests merged:** #12, merged · **Ids done:** 1.7 once its pull request merges
+- **Report:** Status: done. Task 1.7 is merged. |  | Merged: #12 (squash, 'feature/1.7-clamp' into develop, merged once CI passed). | 
+
+### 2026-12-26 13:02 — step 4 started
+- **Unit:** 1.6 · **Executor:** cli · **Worker:** 258fef11-d4af-4a45-b30a-1ab2c70cb1a9 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Usage before:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z)
+
+### 2026-12-26 13:06 — step 4 ended: done
+- **Unit:** 1.6 · **Usage after:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z) · **Measured:** 218s of wall time, 1243329 tokens, $0.023 (run 1) · **Pull requests merged:** #13, merged · **Ids done:** 1.6 once its pull request merges
+- **Report:** Status: done. 1.6 is built, merged as PR #13 (squash, auto-merge) and its CI checks passed. |  | Merged: #13 (task 1.6) | 
+
+### 2026-12-26 13:06 — step 4 started
+- **Unit:** 1.6 · **Executor:** cli, the same worker continued: the squash commit of #13 has no Plan line, so the status does not count the unit as merged · **Worker:** 258fef11-d4af-4a45-b30a-1ab2c70cb1a9 · **Model:** Haiku 5.5 at low effort
+
+### 2026-12-26 13:11 — step 4 ended: done
+- **Unit:** 1.6 · **Usage after:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z) · **Measured:** 301s of wall time, 2293606 tokens, $0.038 (run 2) · **Pull requests merged:** #14, merged · **Ids done:** 1.6 once its pull request merges
+- **Report:** The background wait I started on PR #14 has finished. I had already checked the result: #14 is merged, and its squash commit '030d30d' on develop carries 'Plan: 1.6'. Nothing else is pending for step 4. |  | The step report from my last message stands.
+
+### 2026-12-26 13:13 — stop: waits for the owner
+- **Digest:** done 1.1, 1.2, 1.3, 1.4, 1.6, 1.7 (steps 1, 2 and 4); decided alone D1 for 1.7 (the module name that shadowed a standard module), D2 for 1.5 (a missing table, waits for the owner); usage 5-hour and weekly as read before the run (the account is shared); next: the owner adds the table of rates, then 1.5 and 1.8 can run, and the flow ends
