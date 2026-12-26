@@ -15,7 +15,7 @@ A trial flow of made-up tasks, run to try waves of the framework (strict, 2 work
   "executor": "cli",
   "reuse": "never",
   "commits": "per-step",
-  "run": "steps",
+  "run": "waves",
   "waves": {
     "rolling": false,
     "workers": 2,
@@ -41,7 +41,7 @@ A trial flow of made-up tasks, run to try waves of the framework (strict, 2 work
 | 1 | tasks | 1.1, 1.2 | — | — | 2 | — | C1 | ✅ |
 | 2 | tasks | 1.3, 1.4 | — | — | 2 | — | C1 | ✅ |
 | 3 | tasks | 1.5 | — | — | 1 | — | C1 | ⏸ |
-| 4 | tasks | 1.6, 1.7 | — | — | 2 | — | C1 | ⬜ |
+| 4 | tasks | 1.6, 1.7 | — | — | 2 | — | C1 | ✅ |
 | 5 | tasks | 1.8 | 3 | — | 1 | — | C1 | ⬜ |
 
 State: ⬜ not started · 🟡 running · ⏸ waits for the owner · ⛔ blocked · ✅ done.
