@@ -1,0 +1,19 @@
+Status: done. Task 2.1 is merged and recorded as done on develop.
+
+Merged: pull request #20 (`feature/2.1-is-palindrome`, squash `8e76272`) and pull request #27 (docs, squash `1f477ac`, commit body carries `Plan: 2.1`). Ids done: 2.1.
+
+Decisions: none new. The standing question: the owner decides why bot-triggered runs wait for approval on PR #20. Level suggested: D1.
+
+Deviations: none from the scope.
+- PR #27 marks 2.1 ✅ in `2.1.md` and the phase index, adds `2.1.log.md`, and regenerates the plan summary. On develop, the index shows 2.1 ✅.
+- Before PR #27 I checked develop: it still showed 2.1 🟡, so the missing mark came from the earlier merge, not the plan tools.
+- Auto-merge was enabled on #27 and it merged once its checks passed (`changes`, `documentation checks`, `pr-title` all pass).
+
+Verified: `harness check all` (19 passed) on #27, and the squash commit on develop carries `Plan: 2.1`.
+Not verified: nothing outstanding for 2.1.
+
+Next step: none for this worker; task 2.2 is another worker's unit and I start nothing further.
+
+Recommendations:
+- Make the squash-merge title and body of a task's pull request carry `Plan: <id>` by default, or check it at merge. Why: the plan tools count a task only from that line, and it was missing on #20 until a docs pull request fixed the count.
+- Have the bot stop merging develop into open pull requests. Why: each bot merge moved the branch under me and forced another fetch-and-merge round before a push was accepted.

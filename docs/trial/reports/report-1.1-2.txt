@@ -1,0 +1,14 @@
+Status: done. Task 1.1 is merged and its definition of done holds. The earlier report was not in the required form and I had not run its check, so I have now written it in the form and checked it: `harness flow report-check` passes (8 lines, 587 characters).
+
+Merged: #4 (squash, into develop), ids done: 1.1
+
+Decisions: none
+
+Deviations: none from the scope. The task log `1.1.log.md` and the 1.1 row of the phase index were written as the checks require. I did not run `harness branch update`, because 1.1 was not stacked on another task. I did not start 1.3: the session hook names it as next, but it is another worker's unit.
+
+Next step: none in this step.
+
+Recommendations
+- Say in the `start-task` procedure that `harness branch update` applies only to stacked tasks. "After its squash merge" reads as always required.
+
+The report is saved at `<a scratch folder>/report-1.1.txt`.

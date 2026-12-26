@@ -11,11 +11,11 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Usage:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:25 — step 1 started
-- **Unit:** 1.1 · **Executor:** cli · **Worker:** 60ca5111-a999-4948-9d2a-c386ef63971f · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.1 · **Executor:** cli · **Worker:** 60ca5111-a999-4948-9d2a-c386ef63971f · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:25 — step 1 started
-- **Unit:** 1.2 · **Executor:** cli · **Worker:** b4b9724b-2ee1-4aef-92be-047cfe2791fc · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.2 · **Executor:** cli · **Worker:** b4b9724b-2ee1-4aef-92be-047cfe2791fc · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:28 — step 1 ended: done
@@ -30,7 +30,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** (no JSON answer)
 
 ### 2026-12-26 12:29 — step 2 started
-- **Unit:** 1.3 · **Executor:** cli · **Worker:** dd576dfc-3fdf-418f-ae85-9cae6dfd0931 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.3 · **Executor:** cli · **Worker:** dd576dfc-3fdf-418f-ae85-9cae6dfd0931 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:33 — step 1 ended: done
@@ -45,7 +45,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** Status: done. Task 1.1 is merged and its definition of done holds. The earlier report was not in the required form and I had not run its check, so I have now written it in the form and checked it: harness flow report-check passes (8 lines, 587 characters). |  | Merged: #4 (squash, into develop), ids done: 1.1 | 
 
 ### 2026-12-26 12:33 — step 3 started
-- **Unit:** 1.5 · **Executor:** cli · **Worker:** 133d7fab-6236-4e3e-89b5-f0e924dca318 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.5 · **Executor:** cli · **Worker:** 133d7fab-6236-4e3e-89b5-f0e924dca318 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:34 — step 3 ended: blocked
@@ -74,7 +74,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Unit:** 1.5 · **Choice:** waits for the owner · **Decided by:** orchestrator, below the table of levels (it asks the owner at the stop); the worker's pick is the same
 
 ### 2026-12-26 12:38 — step 2 started
-- **Unit:** 1.4 · **Executor:** cli · **Worker:** 5a259dbc-d20a-439e-b5ca-d45b8fbcd7ef · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.4 · **Executor:** cli · **Worker:** 5a259dbc-d20a-439e-b5ca-d45b8fbcd7ef · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:39 — running
@@ -86,7 +86,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** The background wait finished. It was only the CI recheck for PR #9, which I already confirmed as merged, so nothing changes. Step 1.4 stays done with the report above.
 
 ### 2026-12-26 12:44 — step 2 started
-- **Executor:** cli · **Worker:** 64142d88-bf8a-4b95-85a9-33aaa734843e · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Executor:** cli · **Worker:** 64142d88-bf8a-4b95-85a9-33aaa734843e · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:45 — step 2 ended: done
@@ -101,7 +101,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** Status: blocked. The docs commit is made locally and not pushed. The pre-push documentation check refuses it, and the check is about PR #9, which I cannot change. |  | Merged: #9 (squash ba03a9d, task 1.4). The squash commit carries no Plan: line, so the check reports it as off-plan. | 
 
 ### 2026-12-26 12:48 — step 3 started
-- **Executor:** cli · **Worker:** 60bcc4c2-f1a9-4cf7-9ec0-e7e69df19a06 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Executor:** cli · **Worker:** 60bcc4c2-f1a9-4cf7-9ec0-e7e69df19a06 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:48 — step 3 ended: blocked
@@ -120,7 +120,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Usage:** 5-hour 19% · weekly 51% (read before the run)
 
 ### 2026-12-26 12:57 — step 4 started
-- **Unit:** 1.7 · **Executor:** cli · **Worker:** 2ccb2a15-7a42-4f7a-b5f7-e14b2cefc0db · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.7 · **Executor:** cli · **Worker:** 2ccb2a15-7a42-4f7a-b5f7-e14b2cefc0db · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 19% (resets 2026-12-26T15:30:00Z) · weekly 51% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 12:59 — step 4 ended: blocked
@@ -148,7 +148,7 @@ Append-only log of this flow, written by its orchestrator (the procedure `run-fl
 - **Report:** Status: done. Task 1.7 is merged. |  | Merged: #12 (squash, 'feature/1.7-clamp' into develop, merged once CI passed). | 
 
 ### 2026-12-26 13:02 — step 4 started
-- **Unit:** 1.6 · **Executor:** cli · **Worker:** 258fef11-d4af-4a45-b30a-1ab2c70cb1a9 · **Account:** nil10035 · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
+- **Unit:** 1.6 · **Executor:** cli · **Worker:** 258fef11-d4af-4a45-b30a-1ab2c70cb1a9 · **Account:** — · **Model:** Haiku 5.5 at low effort · **Permissions:** auto · **Estimate:** 1 SP, provisional
 - **Usage before:** 5-hour 41% (resets 2026-12-26T15:30:00Z) · weekly 54% (resets 2026-12-27T21:00:00Z)
 
 ### 2026-12-26 13:06 — step 4 ended: done

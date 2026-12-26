@@ -1,0 +1,18 @@
+Status: blocked. Task 1.5 is claimed and paused, and the table it needs is still missing, so I did no new work.
+
+Merged: none. Task 1.5 has no merged pull request.
+
+Decisions: none. The one question is whether to wait for the owner to add `docs/rates.md`, and the plan settles that: the task says to stop and report blocked when the table is missing.
+
+Deviations: none from the scope. I did not claim a new branch or pull request, because 1.5 already has one.
+
+Evidence:
+- Draft pull request #8 (`feature/1.5-rate-for`, "chore(plan): claim task 1.5") is open, and its commits include "log task 1.5 as blocked (docs/rates.md missing)".
+- That log (`1.5.log.md` on the branch) records the pause, the reason, and the next step: the owner adds `docs/rates.md`, then the task resumes on this branch.
+- `origin/develop` (fetched now) has no `rates` file, so the condition still holds.
+
+Next step: the owner adds `docs/rates.md` to `develop`, then 1.5 resumes on `feature/1.5-rate-for` from pull request #8.
+
+Recommendations:
+- Add `docs/rates.md` to `develop` (or tell me where the table lives), so 1.5 can be finished; this is the only thing blocking it.
+- Task 1.6 also depends on the rate work in the plan, so it is not started here either.

@@ -1,0 +1,18 @@
+Status: done. Task 2.6 is merged to develop and its task log says the same, so the work is finished.
+
+Merged: #29 (squash, `0f56d44`), task 2.6 ✅.
+
+Decisions: none.
+
+Deviations:
+- Added the required `changelog.d/2.6-is-palindrome-loose.md` fragment and the task log `2.6.log.md`, following the pattern of 2.1. Both are in the task's own scope.
+- Pre-push and CI failed once on develop's missing off-plan record for #22 (task 2.4, another worker's). I did not write that record. It landed as #30, and CI then passed.
+- Merged `develop` into the branch twice to resolve conflicts in the phase README. The first merge took develop's 2.7 ✅ row. The second took develop's 2.4 record.
+- The branch was updated remotely (merge of develop, commit `fcd7c26`) while I was working. I merged it in, without force-pushing, and did not touch its content.
+- Full local `harness check all` passed (19 of 19) before the final push.
+
+Next step: none for 2.6. Scope 2.7 was already done by another worker (`16d5732`), so this step is complete.
+
+Recommendations:
+- The off-plan record for #22 was merged to develop without its `Plan:` line; this blocked my CI for a while. Asking the 2.4 worker to add `Plan:` lines to squash commits would avoid it.
+- Two workers pushing to the same phase README caused the conflict. Keeping the status table in per-task files, or giving each worker its own rows, would avoid it.

@@ -1,0 +1,17 @@
+Status: blocked. Task 1.5 cannot be built because `docs/rates.md`, the table of rates it must read, does not exist on `origin/develop`. I checked after a fresh fetch.
+
+Merged: none. Pull request #8 (claim, draft, open) is still a draft; it is not merged and auto-merge is not set.
+
+Decisions: none.
+
+Deviations: none from the scope. The session-start hook named 1.3 as the next task, but the instruction for this run named 1.5 only, so I built 1.5 and left 1.3 to its own worker.
+- Claimed 1.5 on `feature/1.5-rate-for` (draft pull request #8, from develop).
+- Logged the block in `docs/development-plan/phases/phase-1-strict-two-workers/1.5.log.md`, pushed. Task status left at ⬜ in the phase index.
+- No `src/rates.py` function and no catalogue line, because the table is missing and the task forbids inventing rates.
+
+Next step: the owner adds `docs/rates.md`, then 1.5 resumes on its branch.
+
+Recommendations:
+- Add `docs/rates.md` to develop (the owner's data), so 1.5 can run; this is the only thing blocking it.
+- The phase index shows 1.3 as ✅ and the hook suggested 1.3 as next; the orchestrator should check that 1.3 is really done before anyone else starts it.
+- The documentation check rejects backticked paths that do not exist; a blocked log should write such a path without backticks.

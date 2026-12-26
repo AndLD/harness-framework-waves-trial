@@ -1,0 +1,12 @@
+Status: done. 1.3 is merged. The worker stops here: 1.4 is outside my scope.
+
+Merged: #7 (`to_title_case`), tasks 1.3.
+Decisions: none. Spacing is kept rather than collapsed; the plan does not say, and that is my reading.
+Deviations: the session hook named 1.1 as next, but 1.1 has another worker's open claim (#4), so I did not touch it. I took 1.3 as the first ⬜ task in scope.
+Verification: pytest 8 passed, ruff and mypy clean, and CI (documentation checks, pr-title, static checks, verify) passed on #7.
+Incidents: the first push was rejected by the pre-push documentation check (the task log lacked its header and status line, now added). A second push was rejected as non-fast-forward because a bot merged `develop` into the branch. I merged it normally and did not force-push.
+Files: `src/casing.py`, `tests/test_casing.py`, `docs/CATALOGUE.md` (casing line), `changelog.d/1.3-to-title-case.md`, the 1.3 task file, its log `docs/development-plan/phases/phase-1-strict-two-workers/1.3.log.md`, and the phase index row (✅).
+Next step: 1.4 (`to_snake_case`), by the next worker of this flow. It may branch from develop now that 1.3 is merged.
+Recommendations:
+- The session-start hook should skip tasks with open claims from other workers; it named 1.1 while #4 held it.
+- Harness pre-push checks should be run before the first push of a task, so the task-log header fails locally rather than on the push.

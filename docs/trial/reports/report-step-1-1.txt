@@ -1,0 +1,19 @@
+Status: blocked. I stopped before claiming anything, because the first undone task (2.1) has another session's open pull request.
+
+Merged: #18 (task 2.2, `reverse_words`, merged 2026-12-26T13:22:47Z). Its task file still reads 🟡, so the status is stale.
+Decisions: 
+- Is PR #20 (2.1, `feature/2.1-is-palindrome`) yours to continue, or another session's? Options: (a) it is another session's claim, so leave 2.1 alone and let its owner finish it; (b) the owner releases it, and I continue it from its branch. Suggest D1, because the procedure forbids starting or continuing another agent's open claim without the owner.
+- Should I correct the 2.2 status to ✅ in the phase index and its task file? That is a plan write outside this stop, so I left it. Suggest D0.
+
+Deviations: none in the work. I filed no reports and wrote no logs.
+Next step: after the owner decides on PR #20, resume 2.1 (or continue 2.2's status fix), then 2.2 is already merged.
+
+Facts behind the block:
+- PR #20 is open, not a draft, with auto-merge (squash) enabled by AndLD at 2026-12-26T13:17:02Z. Its checks are failing: documentation, static checks and verify fail; changes and pr-title pass.
+- The phase log has no entry naming 2.1 as paused, and there is no `2.1.log.md`, so the rule that lets me continue an open claim is not met.
+- The local branch `feature/2.1-is-palindrome` shows merge commits from develop and origin, so someone has been working on it.
+- The phase index marks 2.1 ⬜ although its PR is open, which shows the claim is not recorded in the plan.
+
+Recommendations:
+- Check why PR #20's three checks fail (documentation, static checks, verify) before any merge, since auto-merge is on and would merge a red PR if its checks later go green. Why: a failing check with auto-merge enabled is the one thing that could land unreviewed work.
+- Record the 2.1 claim in its task file, or close PR #20 if abandoned, so the index matches the open pull request. Why: the index shows ⬜ for a claimed task, which is how this conflict arose.

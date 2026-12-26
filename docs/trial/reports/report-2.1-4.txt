@@ -1,0 +1,19 @@
+Status: partial. Branch updated onto develop, checks pass locally, pushed, and auto-merge is on. The host's CI for the new head is pending, so the merge has not happened.
+
+Merged: none yet. Pull request #20 (`feature/2.1-is-palindrome`, head 67d3475, squash auto-merge on) is open and ready. Task 2.1 is not done.
+
+Decisions: none new. The standing question is for the owner: approve the bot-triggered runs of #20, or decide why they wait. Level suggested: D1.
+
+Deviations: none from the scope.
+- `branch update` merged develop with no conflicts; the phase README's generated block was already current.
+- The remote branch had moved again: a github-actions bot had merged develop into it (8a4426c) on top of the claim commits. I fetched it and merged it in with no conflicts, as I did last time. No force-push.
+- `plan summary` rewrote nothing.
+
+Verified locally: `harness check all` (19 passed), `ruff` clean, `pytest` 31 passed. The pre-push gate passed.
+Not verified: the host's `changes`, `documentation checks` and `pr-title` checks on 67d3475, which are pending.
+
+Next step: when those checks pass, confirm auto-merge is still on and merge #20 if it is still open; then set 2.1 to ✅ in the phase record.
+
+Recommendations:
+- Approve the pending runs of #20 once, or fix the setting that makes bot-triggered runs wait. Why: the bot keeps merging develop into this branch, which is what causes the push races, and every such run waits.
+- Have the bot stop merging develop into open pull requests, or have `branch update` run on the bot's side. Why: each bot merge moves the branch under me and forces another fetch-and-merge round before the push is accepted.
