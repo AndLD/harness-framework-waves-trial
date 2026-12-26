@@ -9,7 +9,7 @@ Small made-up functions that the workers of flow 2 build, to try waves (rolling,
 <!-- phase-tasks:start -->
 | # | Task | Agent | SP | Status |
 | - | ---- | ----- | -- | ------ |
-| [2.1](./2.1.md) | A function `is_palindrome` tells whether a text reads the same both ways | C1 | 1 | 🟡 |
+| [2.1](./2.1.md) | A function `is_palindrome` tells whether a text reads the same both ways | C1 | 1 | ✅ |
 | [2.2](./2.2.md) | A function `reverse_words` reverses the order of the words | C1 | 1 | ✅ |
 | [2.3](./2.3.md) | A function `to_camel_case` joins the words in camel case | C1 | 1 | ✅ |
 | [2.4](./2.4.md) | A function `to_kebab_case` joins the words with hyphens | C1 | 1 | ✅ |
