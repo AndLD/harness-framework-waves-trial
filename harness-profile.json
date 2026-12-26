@@ -38,7 +38,9 @@
     "issues": "docs/development-plan/issues",
     "offPlan": "docs/development-plan/off-plan",
     "changelog": "CHANGELOG.md",
-    "changelogFragments": "changelog.d"
+    "changelogFragments": "changelog.d",
+    "flows": "docs/development-plan/flows",
+    "releases": "docs/development-plan/releases.md"
   },
   "plan": {
     "taskId": "`<phase>.<number>`, with an optional letter suffix (`2.1`, `2.1a`)",
@@ -106,5 +108,25 @@
       "pyproject.toml"
     ],
     "lockCommand": "uv lock"
+  },
+  "flows": {
+    "permissions": {
+      "mode": "auto",
+      "allow": [
+        "Read",
+        "Write",
+        "Edit",
+        "Glob",
+        "Grep",
+        "Bash(git *)",
+        "Bash(gh *)",
+        "Bash(uv *)",
+        "Bash(node harness/tools/harness.mjs *)",
+        "Bash(ls *)",
+        "Bash(cat *)",
+        "Bash(mkdir *)",
+        "Bash(python3 *)"
+      ]
+    }
   }
 }

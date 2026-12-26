@@ -14,8 +14,14 @@ is updated in the change that starts or finishes it.
 <!-- plan-summary:start -->
 | Phase | Theme | Story points | Status |
 | ----- | ----- | ------------ | ------ |
-|  | **Total** | **0** | |
+| 1 | Text helpers, strict run | 8 | ⬜ Not started |
+| 2 | Number helpers, rolling run | 8 | ⬜ Not started |
+|  | **Total of Phases 1–2** | **16** | |
 <!-- plan-summary:end -->
+
+<!-- plan-releases:start -->
+No release is being developed. Next: `0.1.0` (⬜ planned). The order of the releases and of their tasks: [releases](./releases.md). The flows that run them: [flows](./flows/README.md).
+<!-- plan-releases:end -->
 
 <!-- plan-issues:start -->
 **Issue queue** (not a phase; its size is not in the totals above): [0 open](./issues/README.md), 0 SP; 0 archived.
@@ -32,5 +38,6 @@ is updated in the change that starts or finishes it.
 ## Contents
 
 <!-- plan-contents:start -->
-
+- [Phase 1 — Text helpers, strict run (8 SP)](./phases/phase-1-strict-two-workers/README.md)
+- [Phase 2 — Number helpers, rolling run (8 SP)](./phases/phase-2-rolling-three-workers/README.md)
 <!-- plan-contents:end -->
