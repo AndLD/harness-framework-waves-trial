@@ -47,7 +47,15 @@
     "phasesWithFragments": "every phase: each task writes its own log `<task id>.log.md` beside its task file in the phase folder (template: `harness/core/plan/task-log-template.md`); a phase of the older layout keeps its fragments in `work-logs/phase-<n>/`",
     "logCommand": "`node harness/tools/harness.mjs plan log <n>`",
     "estimationScale": "story points (SP), Fibonacci; 1 SP is about half a developer-day or one focused agent session; estimates include the tests the definition of done requires",
-    "resumePhrases": "\"Start Phase N\", \"Continue Phase N\", \"Work the issue queue\", \"Fix I-<n>\"; the phrase approves the pull requests of the named phases and issues"
+    "resumePhrases": "\"Start Phase N\", \"Continue Phase N\", \"Work the issue queue\", \"Fix I-<n>\"; the phrase approves the pull requests of the named phases and issues",
+    "complexity": {
+      "scale": {
+        "C1": "routine: a small function with its tests, fully specified"
+      },
+      "models": {
+        "C1": "Haiku 5.5 at low effort"
+      }
+    }
   },
   "versions": {
     "runtime": "Python 3.12 (the harness tools run on Node.js 22 LTS)"

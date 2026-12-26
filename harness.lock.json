@@ -322,7 +322,7 @@
     "tools/runtime-hooks/session-start.mjs": "f1ecc79f673db587eeb194a13bd645b04ead1426625c81a5b96a10fa6ca842de"
   },
   "managed": {
-    "docs/profile.md": "8ce04e898777efe9354cec86753aeb77d7c1d0742f74fc654276b76567c61ebe",
+    "docs/profile.md": "09ae4eea7c3d5e7def6f4b302afbd541248cfa1e86871d9a5552436d7d9da38b",
     "docs/engineering/rule-checks.md#rule-map": "0cb8f4c3fcce63ab0670c16dc87aa5d2958e75c7cfcd57fc5132baeebad1afb3",
     "AGENTS.md#procedures": "9c44e1fce33e9859b33074b129bb07697b9e9838cdb574f962778fe52ba663ed",
     "AGENTS.md#non-negotiables": "a01f593b8f46d6bd9d2b4bf66e2126d57471507cf00e19e6f7af961b99e0fb9c",
@@ -340,6 +340,6 @@
     ".claude/skills/start-task/SKILL.md": "d9f2384cffcad786bd8b54ae36b814bf9b513da13c0a80e089f4dc23d83e83bc",
     ".claude/skills/update-framework/SKILL.md": "b4cda892d0b9c8a52690064cc6cdad336d6d1d422120e8d74e77303e2033927d"
   },
-  "profile": "b03ba47a5010a73cbc63eed402ffe23b177f50e4ac8129f748e7516bbc9939b0",
+  "profile": "0a72feaeda49d352038ee65fb6ed260d8d66253f41ba90bbdb7703c9a5f81502",
   "overrides": []
 }
