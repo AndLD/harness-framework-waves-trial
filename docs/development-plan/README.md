@@ -12,11 +12,11 @@ is updated in the change that starts or finishes it.
 **Summary** (written from the phase files by `harness plan summary`; edit a phase file, not this table)
 
 <!-- plan-summary:start -->
-| Phase | Theme | Story points | Status |
-| ----- | ----- | ------------ | ------ |
-| 1 | Text helpers, strict run | 8 | ⬜ Not started |
-| 2 | Number helpers, rolling run | 8 | ⬜ Not started |
-|  | **Total of Phases 1–2** | **16** | |
+| Phase | Theme | Story points | Agent complexity | Status |
+| ----- | ----- | ------------ | ---------------- | ------ |
+| 1 | Text helpers, strict run | 8 | C1 | ⬜ Not started |
+| 2 | Number helpers, rolling run | 8 | C1 | ⬜ Not started |
+|  | **Total of Phases 1–2** | **16** | | |
 <!-- plan-summary:end -->
 
 <!-- plan-releases:start -->

@@ -73,6 +73,8 @@ Branch types:
 | Flows | [`development-plan/flows`](./development-plan/flows): the flows, each an ordered chain of steps that delivers releases of the release order, run by an orchestrator with the procedure `run-flow`; a file `flow-<n>-<slug>.md` per flow with its log beside it, and an index `README.md` |
 | Flows' default permissions | the permission mode `auto` and the tools allowed without asking: Read, Write, Edit, Glob, Grep, Bash(git *), Bash(gh *), Bash(uv *), Bash(node harness/tools/harness.mjs *), Bash(ls *), Bash(cat *), Bash(mkdir *), Bash(python3 *), for the workers of a flow whose settings have no `permissions` of their own (the flow's own setting wins) |
 | Off-plan record | [`development-plan/off-plan`](./development-plan/off-plan): the record of work that no task covers (documentation, tooling, CI, a change of the plan), one fragment per pull request named `<pull request number>-<slug>.md` (what changed, why and who asked, what it leaves to do), printed by `harness plan log --off-plan`; a merged pull request has a `Plan: <task id>` line or a fragment (`harness check off-plan`) |
+| Agent complexity | every open task carries a marker in the `Agent` column of its phase file: `C1` routine: a small function with its tests, fully specified |
+| Agent models | `C1` Haiku 5.5 at low effort |
 
 ## 7. Runtime versions
 
