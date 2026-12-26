@@ -15,7 +15,7 @@ is updated in the change that starts or finishes it.
 | Phase | Theme | Story points | Agent complexity | Status |
 | ----- | ----- | ------------ | ---------------- | ------ |
 | 1 | Text helpers, strict run | 8 | C1 | ⬜ Not started |
-| 2 | Number helpers, rolling run | 8 | C1 | ⬜ Not started |
+| 2 | Number helpers, rolling run | 8 | C1 | 🟡 In progress |
 |  | **Total of Phases 1–2** | **16** | | |
 <!-- plan-summary:end -->
 
