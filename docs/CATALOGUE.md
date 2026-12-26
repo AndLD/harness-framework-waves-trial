@@ -9,6 +9,7 @@ The functions of the trial project, one line each, under the heading of their ar
 
 ## words
 
+- `count_words(text: str) -> int`: the number of whitespace-separated words of a text, 0 for an empty text.
 
 ## casing
 
