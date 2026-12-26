@@ -30,6 +30,8 @@ The functions of the trial project, one line each, under the heading of their ar
 
 ## reversal
 
+- `reverse_words(text: str) -> str`: the words of a text in the opposite order, joined by one space (`src/reversal.py`).
+
 
 ## identifiers
 
