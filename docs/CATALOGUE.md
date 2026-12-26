@@ -27,6 +27,7 @@ The functions of the trial project, one line each, under the heading of their ar
 
 ## palindromes
 
+- `is_palindrome(text: str) -> bool`: true when the text equals its reverse (`src/palindromes.py`).
 
 ## reversal
 
