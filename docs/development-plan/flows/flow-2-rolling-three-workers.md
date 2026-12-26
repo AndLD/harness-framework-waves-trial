@@ -38,10 +38,10 @@ A trial flow of made-up tasks, run to try waves of the framework (rolling, 3 wor
 
 | # | Kind | Scope | Needs | Stops for | SP | Est. usage | Model | State |
 | - | ---- | ----- | ----- | --------- | -- | ---------- | ----- | ----- |
-| 1 | tasks | 2.1, 2.2 | — | — | 2 | — | C1 | ⬜ |
-| 2 | tasks | 2.3, 2.4 | — | — | 2 | — | C1 | ⬜ |
-| 3 | tasks | 2.6, 2.7 | — | — | 2 | — | C1 | ⬜ |
-| 4 | tasks | 2.5 | 3 | — | 1 | — | C1 | ⬜ |
+| 1 | tasks | 2.1, 2.2 | — | — | 2 | — | C1 | ✅ |
+| 2 | tasks | 2.3, 2.4 | — | — | 2 | — | C1 | ✅ |
+| 3 | tasks | 2.6, 2.7 | — | — | 2 | — | C1 | ✅ |
+| 4 | tasks | 2.5 | 3 | — | 1 | — | C1 | ⏸ |
 | 5 | tasks | 2.8 | 4 | — | 1 | — | C1 | ⬜ |
 
 State: ⬜ not started · 🟡 running · ⏸ waits for the owner · ⛔ blocked · ✅ done.
