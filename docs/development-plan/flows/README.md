@@ -9,6 +9,6 @@ The table is written from the flow files by `harness plan summary`; edit a flow 
 <!-- flows-index:start -->
 | Flow | Releases | Mode | Size | Est. usage | Status |
 | ---- | -------- | ---- | ---- | ---------- | ------ |
-| [1 — Strict waves with two workers](./flow-1-strict-two-workers.md) | `0.1.0` | brainstorm | 8 SP | — | ⬜ |
+| [1 — Strict waves with two workers](./flow-1-strict-two-workers.md) | `0.1.0` | brainstorm | 8 SP | — | ⏸ |
 | [2 — Rolling waves with three workers](./flow-2-rolling-three-workers.md) | `0.2.0` | brainstorm | 8 SP | — | ⬜ |
 <!-- flows-index:end -->
