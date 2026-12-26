@@ -1,4 +1,4 @@
-from numbers import clamp
+from number_limits import clamp
 
 
 def test_clamp_keeps_a_value_inside_the_limits() -> None:
