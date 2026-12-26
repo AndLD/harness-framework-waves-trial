@@ -33,6 +33,7 @@ The functions of the trial project, one line each, under the heading of their ar
 ## palindromes
 
 - `is_palindrome(text: str) -> bool`: true when the text equals its reverse (`src/palindromes.py`).
+- `is_palindrome_loose(text: str) -> bool`: `is_palindrome` of the text in lower case without spaces (`src/palindromes.py`).
 
 ## reversal
 
