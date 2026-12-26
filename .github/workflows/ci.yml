@@ -91,6 +91,7 @@ jobs:
       - run: uv sync --locked
       - run: uv run ruff check .
       - run: uv run mypy .
+      - run: uv run pytest -q
       - run: node harness/tools/harness.mjs check all
 
   verify:
