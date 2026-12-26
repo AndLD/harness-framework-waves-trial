@@ -40,9 +40,9 @@ A trial flow of made-up tasks, run to try waves of the framework (rolling, 3 wor
 | - | ---- | ----- | ----- | --------- | -- | ---------- | ----- | ----- |
 | 1 | tasks | 2.1, 2.2 | — | — | 2 | — | C1 | ⬜ |
 | 2 | tasks | 2.3, 2.4 | — | — | 2 | — | C1 | ⬜ |
-| 3 | tasks | 2.5 | — | — | 1 | — | C1 | ⬜ |
-| 4 | tasks | 2.6, 2.7 | — | — | 2 | — | C1 | ⬜ |
-| 5 | tasks | 2.8 | 3 | — | 1 | — | C1 | ⬜ |
+| 3 | tasks | 2.6, 2.7 | — | — | 2 | — | C1 | ⬜ |
+| 4 | tasks | 2.5 | 3 | — | 1 | — | C1 | ⬜ |
+| 5 | tasks | 2.8 | 4 | — | 1 | — | C1 | ⬜ |
 
 State: ⬜ not started · 🟡 running · ⏸ waits for the owner · ⛔ blocked · ✅ done.
 
@@ -56,8 +56,8 @@ State: ⬜ not started · 🟡 running · ⏸ waits for the owner · ⛔ blocked
 | 1 | 2.2 | 1 | — | reversal |
 | 1 | 2.3 | 2 | — | identifiers |
 | 1 | 2.4 | 2 | — | identifiers |
-| 1 | 2.5 | 3 | — | taxes |
-| 1 | 2.7 | 4 | — | statistics |
-| 2 | 2.6 | 4 | 2.1 | palindromes |
-| 2 | 2.8 | 5 | 2.5, step 3 | taxes |
+| 1 | 2.7 | 3 | — | statistics |
+| 2 | 2.6 | 3 | 2.1 | palindromes |
+| 3 | 2.5 | 4 | step 3 | taxes |
+| 4 | 2.8 | 5 | 2.5, step 4 | taxes |
 <!-- flow-waves:end -->
