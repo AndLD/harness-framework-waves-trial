@@ -1,0 +1,16 @@
+Status: blocked. `docs/rates.md` is still missing from `origin/develop` after a fresh fetch, so 1.5 cannot be built. Nothing else in the task can be done without it.
+
+Merged: none. Pull request #8 (claim, draft, open) is still a draft with no auto-merge.
+
+Decisions: none.
+
+Deviations: none from the scope. The session-start hook names 1.4 as next, but 1.4 is outside my scope and I did not start it.
+- Branch `feature/1.5-rate-for` holds the claim commit and the blocked log `docs/development-plan/phases/phase-1-strict-two-workers/1.5.log.md`, both pushed. The documentation check passes.
+- No `src/rates.py` function and no catalogue line, because the task forbids inventing rates.
+
+Next step: the owner adds `docs/rates.md` to develop, then 1.5 resumes on its branch.
+
+Recommendations:
+- Add `docs/rates.md` (the owner's table of rates) to develop; it is the only thing blocking 1.5.
+- Decide whether 1.5 should wait for that table or be reassigned; a worker cannot supply it.
+- Leave pull request #8 as a draft until the table exists, so the claim does not look like finished work.

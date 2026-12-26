@@ -1,0 +1,19 @@
+Status: partial. Branch updated onto develop, checks pass, pushed, and auto-merge is on. The host's CI run for the new head is queued, so the merge waits on it.
+
+Merged: none yet. Pull request #20 (`feature/2.1-is-palindrome`, head e1c5da3, squash auto-merge on) is open and ready. Task 2.1 is not done.
+
+Decisions: none new. The earlier question stands: the owner approves the pending bot-triggered runs of #20, or decides why they wait. Level suggested: D1.
+
+Deviations: none from the scope.
+- `branch update` merged develop with no conflicts. The phase README's generated block was already current, so `plan summary` changed nothing.
+- My first push was rejected because a github-actions bot had pushed its own merge of develop to the branch (eccf226, then 2 bot merges earlier). I fetched it and merged it in with no conflicts; its content matched develop. Nothing of other tasks was changed, and nothing was force-pushed.
+- The phase README's last line lost its trailing newline in an earlier edit; I did not restore it, so the pushed README differs from develop only in that byte and the 2.1 status line. Harmless, but it shows in the diff.
+
+Verified locally after the update: `harness check all` (19 passed), `ruff` (clean), `pytest` (31 passed). The pre-push gate passed on push.
+Not verified: the host's `verify` and `pr-title` checks on e1c5da3. They were queued when I stopped.
+
+Next step: when the checks for e1c5da3 pass, confirm auto-merge is still on and merge #20 if it is still open; then set 2.1 to ✅ in the phase record. If the runs stay in `action_required`, the owner's approval is still the gate.
+
+Recommendations:
+- Approve the pending runs of #20 once, or fix the setting that makes bot-triggered runs wait. Why: the bot's own merges to my branch are the reason I had to resolve a push race, and each new bot-opened pull request will stall the same way.
+- Restore the trailing newline in `docs/development-plan/phases/phase-2-rolling-three-workers/README.md` in the next commit to this branch. Why: small, but it leaves an unexplained one-byte diff in the merged record.

@@ -1,0 +1,13 @@
+Status: done. Task 2.3 is built, merged, and recorded as ✅ on develop.
+
+Merged: #19 (feature, squash, `bb9bb14`, which is the claim PR retitled), #21 (record of the merge, `docs(plan): record the merge of task 2.3`). Done ids: 2.3.
+
+Decisions: none.
+
+Deviations: none from the scope. Only 2.3 was built. The record PR (#21) follows the 1.6 pattern (`docs/2.3-merge-record`), and it is a docs change that touches only 2.3's own files. Verified: pytest 23 passed (including 4 new tests), ruff and mypy clean, CI green on #19. I added `2.3.log.md` and an `identifiers` heading in `docs/CATALOGUE.md`.
+
+Next step: the step's next task is 2.4 (`to_kebab_case`), which is another worker's unit. Nothing else in scope is left for me.
+
+Recommendations:
+- The task's definition of done, as I read it, is the function, its tests, and the catalogue line. The phase file names no separate DoD, so I treated those as met. Confirm this matches the method if it is stricter.
+- The repo's `pyproject.toml` lists pytest, ruff and mypy as dev dependencies, but the sandbox had none installed. I installed them locally with pip; the host's CI ran the real gates and passed.

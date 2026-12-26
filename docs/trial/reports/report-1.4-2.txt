@@ -1,0 +1,15 @@
+Status: blocked. The docs commit is made locally and not pushed. The pre-push documentation check refuses it, and the check is about PR #9, which I cannot change.
+
+Merged: #9 (squash `ba03a9d`, task 1.4). The squash commit carries no `Plan:` line, so the check reports it as off-plan.
+
+Decisions:
+- Whether to record PR #9 as off-plan by adding `docs/development-plan/off-plan/9-<slug>.md`, which is what the check asks for. That would mislabel a planned task, so I did not do it. Options: (a) add the off-plan record and accept the mislabel; (b) have the plan tools count the `Plan:` line in the PR body or in the claim commit, which needs a change to the tools; (c) leave 1.4 as merged and fix the tools later. My suggestion is (b), at D2, because it fixes the count without a false record.
+- I did not push with `--no-verify`, because that would bypass a repository gate.
+
+Deviations: none in scope. Nothing else was touched. Reports filed: none.
+
+Next step: once the owner picks an option, push branch `chore/1.4-plan-merge` (commit `08c4e81`, with the `Plan: 1.4` line) and open its pull request with auto-merge. The local branch is in the worktree at `scratchpad/wt/1.4`.
+
+Recommendations:
+- The check should accept a `Plan:` line in the PR body, since squash merges take the body from there, so the claim PR's `Plan: 1.4` line was lost in the squash commit. Why: a squash merge of a claim PR otherwise always trips this check.
+- The off-plan check should name which commit it read, so its message says that the squash commit is the one without the line. Why: the message as written sends the reader toward a false off-plan record.

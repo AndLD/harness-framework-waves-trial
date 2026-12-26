@@ -1,0 +1,14 @@
+Status: done. Both 1.3 and 1.4 were already finished on `develop` before this session, so I made no new commits or pull requests. I checked them and stopped.
+
+Merged: #7 (1.3, `to_title_case`); #9 (claim of 1.4, which also carried its implementation)
+Done: 1.3, 1.4. Verified on `origin/develop` (`ba03a9d`): `uv run pytest -q` 14 passed, `ruff check` and `mypy src` clean. Phase index shows ✅ for both.
+Decisions: none
+Deviations:
+- 1.4's feature commits (`dc9eb2a`, `fa6e499`) were pushed to `feature/1.4-snake-case` before #9 was squash-merged, so they reached `develop` inside `ba03a9d`. No separate pull request was opened for the implementation. Its log and changelog fragment are in `develop` too.
+- The 1.4 log records a reading choice: runs of whitespace collapse to one underscore. It is in `1.4.log.md`.
+- Reports filed: none.
+- I left the worktree detached at `origin/develop`.
+Next step: 1.5 (`rate_for`) is outside this step's scope. Its claim pull request #8 is open as a draft. I did not start it.
+Recommendations:
+- Consider checking for a pull request before merging a claim, so that implementation commits pushed after the claim are not folded silently into a squash. Why: here the 1.4 code reached `develop` with no pull request of its own and no review of its own.
+- The session-start hook prints 1.5 as the next task. Scope rules put 1.5 out of this step, so the orchestrator should pick it for the next step.

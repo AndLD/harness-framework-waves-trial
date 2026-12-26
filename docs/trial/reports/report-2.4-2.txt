@@ -1,0 +1,19 @@
+Status: blocked. The 2.4 work is done and verified, but PR #22 cannot merge until develop has a record for PR #18.
+
+Merged: none. PR #22 is open and ready for review, with squash auto-merge on (checked after the last push).
+
+Decisions: one, for the orchestrator. Who writes the off-plan record for #18: the 2.2 worker, or the orchestrator on develop. I did not write it, because it is another unit's record. Suggested level: D1.
+
+Deviations:
+- Phase 2 status set to 🟡 in its index and in the plan summary. The DoD requires this, and it was still ⬜ after 2.3 merged.
+- Commit history: I merged `origin/develop` into my branch (fd1d3f8) to clear "behind". I did not force-push.
+- The `verify` job fails now too, but only because its needed jobs fail. Its "Cannot find module harness.mjs" line is a later step, and I did not investigate it.
+- The 2.4 log (`2.4.log.md`) records the block (fc11523).
+
+Verified locally: pytest 26 passed with coverage 100%, ruff, mypy, and the pre-push gate. CI on the PR: documentation checks and static checks fail, both on the off-plan check for #18. verify is pending on them.
+
+Next step: when develop has the #18 record and CI is green, PR #22 squash-merges by itself. Then retarget nothing (base is develop) and run `harness branch update`.
+
+Recommendations:
+- Add the off-plan record for #18 on develop before anyone else branches from it, because every new task branch now fails CI for this reason.
+- Make the off-plan check ignore commits the branch did not add, or have CI check the branch, not the merge ref, so one missing record does not block unrelated pull requests.

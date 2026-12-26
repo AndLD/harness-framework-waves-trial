@@ -1,0 +1,18 @@
+Status: blocked. Task 1.5 cannot be finished yet, because the table of rates is still missing.
+
+Merged: none. Pull request #8 (`feature/1.5-rate-for`, draft, open) is still the claim of an earlier session and has not been merged.
+
+Decisions: none. The plan says to stop and report blocked when `docs/rates.md` is missing, so there is nothing to choose.
+
+Deviations: none from the scope. I did not write `src/rates.py`, the catalogue line, or any rate, because the table is the owner's data and the task forbids inventing rates.
+
+Evidence (rechecked now, after a fetch):
+- `origin/develop` (at 8c9b6c5) has no `docs/rates.md`; the only matches for "rate" are two unrelated harness files.
+- `origin/main` has no such file either.
+- Pull request #8 is still open, draft, and its last commit is "log task 1.5 as blocked (docs/rates.md missing)".
+
+Next step: the owner adds `docs/rates.md` to `develop`, then 1.5 resumes on `feature/1.5-rate-for` from pull request #8. Its log is `docs/development-plan/phases/phase-1-strict-two-workers/1.5.log.md` on that branch.
+
+Recommendations:
+- Add `docs/rates.md` to `develop` so 1.5 can be finished; it is the only thing blocking it.
+- Task 1.6 may depend on the same rate table, so it should wait as well; I did not start it.

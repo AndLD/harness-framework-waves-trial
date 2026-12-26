@@ -1,0 +1,19 @@
+Status: blocked. Task 1.7 is claimed and partly built. Its tests fail at collection, so it is not done. The blocker is a naming decision the owner has to make; I did not guess.
+
+Merged: none. Draft PR #12 (`feature/1.7-clamp`) is open, the branch matches the remote at `eff8a36`, and auto-merge is off, as it should be while the task is not done.
+
+Decisions:
+- `src/numbers.py` shadows Python's standard `numbers` module. `from numbers import clamp` fails, so `tests/test_numbers.py` does not collect (`uv run pytest -q`: 1 error). Options: (a) rename the module, e.g. `src/number_limits.py`, which changes the path the plan names; (b) keep `src/numbers.py` and load it under another name in the tests, which leaves the shadowing in place. Suggested level: D2, because the plan fixes the path and the owner should choose.
+- `low` above `high` returns `high`, a reading choice the plan does not settle. Suggested level: D0, confirm or change.
+
+Deviations:
+- Done: claim (empty commit, PR #12), `clamp` in `src/numbers.py`, four tests, the catalogue line, `changelog.d/1.7-clamp.md`. Lint and mypy pass.
+- Not done: the passing test run, ✅ in the task file and table, and the merge.
+- The task is 🟡 in its file and in the phase table, which the documentation check requires.
+- Log: `docs/development-plan/phases/phase-1-strict-two-workers/1.7.log.md`.
+- No other tasks were touched. 1.5 has its own open draft PR #8, and 1.6 and 1.8 were left alone.
+
+Next step: when the owner picks an option, fix the import, run the checks, mark 1.7 ✅, and enable squash auto-merge on #12.
+
+Recommendations:
+- Check plan module names against the standard library when the plan is written, for example `numbers`, `types`, `random` and `string`. Why: this clash only surfaced when the test imported the module, after the claim was already made.
