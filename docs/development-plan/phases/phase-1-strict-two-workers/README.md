@@ -14,7 +14,7 @@ Small made-up functions that the workers of flow 1 build, to try waves (strict, 
 | [1.3](./1.3.md) | A function `to_title_case` capitalises each word | C1 | 1 | ✅ |
 | [1.4](./1.4.md) | A function `to_snake_case` joins the words with underscores | C1 | 1 | ✅ |
 | [1.5](./1.5.md) | A function `rate_for` reads a currency rate from the table of rates | C1 | 1 | ⬜ |
-| [1.6](./1.6.md) | A function `slug_with_date` puts a date before a slug | C1 | 1 | ⬜ |
+| [1.6](./1.6.md) | A function `slug_with_date` puts a date before a slug | C1 | 1 | ✅ |
 | [1.7](./1.7.md) | A function `clamp` keeps a number between two limits | C1 | 1 | ✅ |
 | [1.8](./1.8.md) | A function `apply_rate` converts an amount by a rate | C1 | 1 | ⬜ |
 <!-- phase-tasks:end -->

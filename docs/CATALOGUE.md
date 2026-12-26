@@ -5,6 +5,7 @@ The functions of the trial project, one line each, under the heading of their ar
 ## slugs
 
 - `slugify(title)`: turns a title into a lowercase, hyphenated slug (`src/slugs.py`).
+- `slug_with_date(title: str, date: str) -> str`: the date, a hyphen and the slug of a title (`src/slugs.py`).
 
 
 ## words
