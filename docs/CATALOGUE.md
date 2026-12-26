@@ -4,6 +4,8 @@ The functions of the trial project, one line each, under the heading of their ar
 
 ## slugs
 
+- `slugify(title)`: turns a title into a lowercase, hyphenated slug (`src/slugs.py`).
+
 
 ## words
 
