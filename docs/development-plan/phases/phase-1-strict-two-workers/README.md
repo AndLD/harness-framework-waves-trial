@@ -11,7 +11,7 @@ Small made-up functions that the workers of flow 1 build, to try waves (strict, 
 | - | ---- | ----- | -- | ------ |
 | [1.1](./1.1.md) | A function `slugify` turns a title into a lowercase, hyphenated slug | C1 | 1 | ✅ |
 | [1.2](./1.2.md) | A function `count_words` counts the words of a text | C1 | 1 | ✅ |
-| [1.3](./1.3.md) | A function `to_title_case` capitalises each word | C1 | 1 | ⬜ |
+| [1.3](./1.3.md) | A function `to_title_case` capitalises each word | C1 | 1 | ✅ |
 | [1.4](./1.4.md) | A function `to_snake_case` joins the words with underscores | C1 | 1 | ⬜ |
 | [1.5](./1.5.md) | A function `rate_for` reads a currency rate from the table of rates | C1 | 1 | ⬜ |
 | [1.6](./1.6.md) | A function `slug_with_date` puts a date before a slug | C1 | 1 | ⬜ |
