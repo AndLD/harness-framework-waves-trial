@@ -69,6 +69,9 @@ Branch types:
 | Estimation scale | story points (SP), Fibonacci; 1 SP is about half a developer-day or one focused agent session; estimates include the tests the definition of done requires |
 | Resume phrases | "Start Phase N", "Continue Phase N", "Work the issue queue", "Fix I-<n>"; the phrase approves the pull requests of the named phases and issues |
 | Issue queue | [`development-plan/issues`](./development-plan/issues): the defects and improvements found in use, not a phase; a file `I-<n>.md` per issue with its log beside it, branch `bugfix/I-<n>-<slug>`, the open ones in the folder's `README.md`, the finished ones in `archived/` |
+| Release order | [`development-plan/releases.md`](./development-plan/releases.md): the table of the releases and of the tasks in each, in order; the plan index links to it and shows the current release |
+| Flows | [`development-plan/flows`](./development-plan/flows): the flows, each an ordered chain of steps that delivers releases of the release order, run by an orchestrator with the procedure `run-flow`; a file `flow-<n>-<slug>.md` per flow with its log beside it, and an index `README.md` |
+| Flows' default permissions | the permission mode `auto` and the tools allowed without asking: Read, Write, Edit, Glob, Grep, Bash(git *), Bash(gh *), Bash(uv *), Bash(node harness/tools/harness.mjs *), Bash(ls *), Bash(cat *), Bash(mkdir *), Bash(python3 *), for the workers of a flow whose settings have no `permissions` of their own (the flow's own setting wins) |
 | Off-plan record | [`development-plan/off-plan`](./development-plan/off-plan): the record of work that no task covers (documentation, tooling, CI, a change of the plan), one fragment per pull request named `<pull request number>-<slug>.md` (what changed, why and who asked, what it leaves to do), printed by `harness plan log --off-plan`; a merged pull request has a `Plan: <task id>` line or a fragment (`harness check off-plan`) |
 
 ## 7. Runtime versions

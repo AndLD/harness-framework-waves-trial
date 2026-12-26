@@ -322,7 +322,7 @@
     "tools/runtime-hooks/session-start.mjs": "f1ecc79f673db587eeb194a13bd645b04ead1426625c81a5b96a10fa6ca842de"
   },
   "managed": {
-    "docs/profile.md": "7acd6849206f0a3a2ea353fae0bfb25ea281312a2b2706cd74485a63c9694108",
+    "docs/profile.md": "8ce04e898777efe9354cec86753aeb77d7c1d0742f74fc654276b76567c61ebe",
     "docs/engineering/rule-checks.md#rule-map": "0cb8f4c3fcce63ab0670c16dc87aa5d2958e75c7cfcd57fc5132baeebad1afb3",
     "AGENTS.md#procedures": "9c44e1fce33e9859b33074b129bb07697b9e9838cdb574f962778fe52ba663ed",
     "AGENTS.md#non-negotiables": "a01f593b8f46d6bd9d2b4bf66e2126d57471507cf00e19e6f7af961b99e0fb9c",
@@ -334,12 +334,12 @@
     ".claude/skills/harness-review/SKILL.md": "10bdc29a6cb4b18a6c804bf40eb38056f57ad32ffd40284c2020ceb1fca2f4c4",
     ".claude/skills/new-adapter/SKILL.md": "59c45440c88897a90b3dcc5cdd59b6cd4143dd3b1d2853b64e80b655994ef81b",
     ".claude/skills/open-pull-request/SKILL.md": "d02959721e847c2ec7ca83acf978ed2f68eb140e494f7c2273da248ea6485c8a",
-    ".claude/skills/release/SKILL.md": "f49480863904c4ca8ac1902843cd3a6490244465fc800024cc0726767d172547",
+    ".claude/skills/release/SKILL.md": "e5b144e2ad0559dfde142e2f5ebfb58cf181edefbd540dfcb18288c6a5f19a3b",
     ".claude/skills/run-flow/SKILL.md": "f4b8b0c3700c14f28674633bcfb164370b6d8db87363772121e8de64197109f0",
     ".claude/skills/security-review/SKILL.md": "90aa84272685c195f6a03115dc8af075de4f692adb09b91be09077de1982182e",
     ".claude/skills/start-task/SKILL.md": "d9f2384cffcad786bd8b54ae36b814bf9b513da13c0a80e089f4dc23d83e83bc",
     ".claude/skills/update-framework/SKILL.md": "b4cda892d0b9c8a52690064cc6cdad336d6d1d422120e8d74e77303e2033927d"
   },
-  "profile": "774762a700cd8105d129e05b5763715cb6c954c5b5b05e12f00535b16b6efe4b",
+  "profile": "b03ba47a5010a73cbc63eed402ffe23b177f50e4ac8129f748e7516bbc9939b0",
   "overrides": []
 }
